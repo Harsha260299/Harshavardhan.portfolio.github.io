@@ -1,3 +1,34 @@
+# Harshavardhan Thummala — Data Engineer Portfolio
+
+Professional portfolio of a Microsoft- and AWS-certified Data Engineer with nearly five years of IT experience.
+
+**Live site:** https://harsha260299.github.io/Harshavardhan.portfolio.github.io/
+
+## Professional experience
+
+- **Tata Consultancy Services — Systems Engineer** (Feb 2022–Oct 2026)
+  - **ASDA Retail — Azure Data Engineer** (Mar 2023–Oct 2026): Azure Databricks, ADF, PySpark, Delta Lake, incremental processing, data quality and retail analytics.
+  - **Ericsson — AWS Email Services & Analytics — Solution Developer** (Apr 2022–Feb 2023): AWS SES, IAM, Firehose, S3, Athena and Power BI.
+
+## Personal learning project
+
+- [Height–Weight Prediction — Databricks MLOps](https://github.com/Harsha260299/height-weight-mlops): Medallion Architecture, scikit-learn, MLflow, Unity Catalog Model Registry, and Databricks Asset Bundles. This is an educational capstone.
+
+## Website
+
+Static, responsive GitHub Pages portfolio built with HTML, CSS and JavaScript.
+
+- `index.html` — portfolio content and layout
+- `style.css` — responsive design
+- `script.js` — navigation, animation and interaction
+- `assets/` — profile and icon images
+
+To preview locally, run a static HTTP server from the repository root, for example `python -m http.server 8000`, and open http://localhost:8000/.
+
+The site is published from the repository's `main` branch via GitHub Pages.
+
+---
+
 # 🚀 Enhanced Portfolio Website - Feature Overview
 
 ## ✨ What's Been Enhanced

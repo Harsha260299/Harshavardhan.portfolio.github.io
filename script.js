@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     if (typewriterElement) {
         const text = typewriterElement.textContent;
-        const roles = ['Cloud Data Engineer', 'AWS Specialist', 'Azure Expert', 'PySpark Developer'];
+        const roles = ['Data Engineer', 'Azure Databricks Engineer', 'PySpark & SQL Developer', 'Cloud Data Engineer'];
         let roleIndex = 0;
         let charIndex = 0;
         let isDeleting = false;
