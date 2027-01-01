@@ -242,31 +242,56 @@ button:focus-visible,
 }
 
 .logo {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    font-weight: 700;
-    font-size: 1.1rem;
+    gap: 11px;
+    flex-shrink: 0;
+    min-width: 0;
+    text-decoration: none;
 }
 
 .logo-icon {
-    width: 36px;
-    height: 36px;
-    display: flex;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     background: var(--gradient-primary);
-    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 11px;
     color: white;
-    font-size: 0.9rem;
+    font-size: 1.05rem;
 }
 
 .logo-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
     color: var(--text-primary);
+    line-height: 1.15;
 }
 
-.logo-accent {
-    color: var(--accent-blue);
+.logo-name {
+    font-size: 0.95rem;
+    font-weight: 750;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+
+.logo-role {
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: var(--accent-cyan);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+@media (max-width: 380px) {
+    .logo { gap: 8px; }
+    .logo-icon { width: 34px; height: 34px; flex-basis: 34px; }
+    .logo-name { font-size: 0.82rem; }
+    .logo-role { font-size: 0.62rem; }
 }
 
 /* Navigation */
